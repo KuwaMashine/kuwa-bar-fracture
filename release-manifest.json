@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Bar Fracture 0.1.amxd",
+      "name": "Kuwa Bar Fracture 0.1.amxd",
+      "title": "Bar Fracture",
+      "slug": "bar-fracture",
+      "group": "sound-lab",
+      "published_before_sha256": "6fe74b113d4e874720e6cd6051cae32159fb1e69b5b0a822a0b92263a6c94033",
+      "sha256": "d99cb019a7bbdc16530da452483c3f24aace944115b5800a51f74fc0a8e8134e",
+      "bytes": 124226,
+      "repository": "kuwa-bar-fracture",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
